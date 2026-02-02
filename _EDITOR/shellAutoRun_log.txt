@@ -1,0 +1,5 @@
+S/Unix shell started, type your command.
+>- S:ACP  Drift car BACKUP/sh: can't find tty fd: No such device or address
+>- S:ACP  Drift car BACKUP/sh: warning: won't have full job control
+>- S:ACP  Drift car BACKUP/ :ACP  Drift car BACKUP $ 
+>- S:ACP  Drift car BACKUP/Shell finalized
